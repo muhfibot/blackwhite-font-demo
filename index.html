@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black & White Font Demo</title>
+  <!-- Google Fonts CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Space Mono', monospace;
+      background:#0f0f0f; color:#ffffff;
+      min-height:100vh;
+      padding:2rem;
+      line-height:1.6;
+    }
+    h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; letter-spacing:-0.5px; }
+    .card {
+      background:#1a1a1a;
+      border:1px solid #333;
+      border-radius:8px;
+      padding:1.5rem;
+      margin:1rem 0;
+    }
+    .accent { color:#dedede; }
+  </style>
+</head>
+<body>
+  <h1>Black & White Font Demo</h1>
+  <p>Halaman ini memakai <strong>Space Mono & Space Grotesk</strong> sebagai font utama.</p>
+  
+  <div class="card">
+    <h2>H1 Judul dengan Space Grotesk</h2>
+    <p>Ini paragraf dengan font mono — rapi di semua ukuran layar.</p>
+  </div>
+  
+  <div class="card">
+    <h3>Fitur:</h3>
+    <ul>
+      <li>Tema gelap penuh</li>
+      <li>Font kustom via Google Fonts</li>
+      <li>Tanpa framework JS — ringan & cepat</li>
+    </ul>
+  </div>
+</body>
+</html>
